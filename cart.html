@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>سلة المشتريات | Setro Store</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+    <link rel="stylesheet" href="css/index.css" />
+  </head>
+  <body>
+    <header class="main-header" id="mainHeader">
+      <div class="container">
+        <div class="header-main">
+              <a href="cart.html" class="cart-icon" aria-label="السلة">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="cart-badge" id="headerCartCount">0</span>
+        </a>
+          <a href="/" class="brand-logo">
+            <img src="images/logo.png" alt="Logo" />
+          </a>
+          <button
+            class="menu-btn"
+            id="mobileMenuToggle"
+            type="button"
+            aria-label="فتح القائمة"
+            aria-expanded="false"
+          >
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+         <div class="categories-bar">
+          <a href="products.html?category=all" class="category active">الكل</a>
+
+          <a href="products.html?category=ramadan" class="category">
+            زينة رمضان
+          </a>
+
+          <a href="products.html?category=eid" class="category"> زينة العيد </a>
+
+          <a href="products.html?category=birthday" class="category">
+            زينة الحفلات والسبوع
+          </a>
+
+          <a href="products.html?category=envelopes" class="category">
+            الأظرف
+          </a>
+
+          <a href="products.html?category=kids" class="category">
+            ألعاب الأطفال
+          </a>
+        </div>
+      </div>
+    </header>
+    <div class="menu-overlay" id="menuOverlay"></div>
+    <aside class="side-menu" id="sideMenu">
+      <div class="side-menu-top">
+        <img src="images/logo.png" alt="Logo" />
+        <button id="closeMenu" class="close-menu" type="button">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <nav class="side-navigation">
+        <a href="/" class="side-link active">
+          <i class="fas fa-home"></i> <span>الرئيسية</span>
+        </a>
+         <a href="products.html" class="side-link">
+          <i class="fas fa-box"></i> <span>المنتجات</span>
+        </a>
+        <a href="about-us.html" class="side-link">
+          <i class="fas fa-users"></i> <span>من نحن</span>
+        </a>
+       
+        <a href="#blog" class="side-link">
+          <i class="fas fa-newspaper"></i> <span>المدونة</span>
+        </a>
+        <a href="#contact" class="side-link">
+          <i class="fas fa-phone"></i> <span>تواصل معنا</span>
+        </a>
+      </nav>
+    </aside>
+    <main class="cart-page">
+      <div class="container">
+        <div class="cart-heading">
+          <div>
+            <span class="section-label"> طلبك </span>
+            <h1>سلة المشتريات</h1>
+            <p>راجع منتجاتك وكمياتها قبل تأكيد الطلب</p>
+          </div>
+          <div class="cart-count">
+            <i class="fas fa-bag-shopping"></i>
+            <span id="cartCount"> 0 منتجات </span>
+          </div>
+        </div>
+        <div id="cartContent">
+          <div class="cart-layout">
+            <div class="cart-products" id="cartProducts"></div>
+            <aside class="cart-summary">
+              <div class="summary-header">
+                <h2>ملخص الطلب</h2>
+                <i class="fas fa-receipt"></i>
+              </div>
+              <div class="summary-row">
+                <span> عدد المنتجات </span>
+                <strong id="summaryCount"> 0 </strong>
+              </div>
+              <div class="summary-row total-row">
+                <span> الإجمالي الكلي </span>
+                <strong>
+                  <span id="cartTotal"> 0 </span> <small> ر.س </small>
+                </strong>
+              </div>
+              <button class="confirm-order" id="confirmOrder" type="button">
+                <i class="fab fa-whatsapp"></i>
+                <span> تأكيد الطلب عبر واتساب </span>
+              </button>
+              <div class="secure-note">
+                <i class="fas fa-shield-halved"></i>
+                <span> سيتم إرسال تفاصيل طلبك مباشرة عبر واتساب </span>
+              </div>
+            </aside>
+          </div>
+        </div>
+        <div class="empty-cart" id="emptyCart">
+          <div class="empty-icon"><i class="fas fa-cart-shopping"></i></div>
+          <h2>السلة فارغة</h2>
+          <p>لم تقم بإضافة أي منتجات إلى السلة حتى الآن</p>
+          <a href="products.html" class="browse-products">
+            <i class="fas fa-store"></i> تصفح المنتجات
+          </a>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-main">
+          <div class="footer-brand">
+            <a href="/" class="brand-logo">
+              <div class="logo-wrapper">
+                <div class="app-logo">
+                  <img src="images/logo.png" height="100" alt="Setro Store" />
+                </div>
+              </div>
+            </a>
+          </div>
+          <nav class="footer-links">
+            <a href="/"> الرئيسية </a> <a href="about-us.html"> من نحن ؟ </a>
+            <a href="products.html"> المنتجات </a> <a href="#blog"> المدونة </a>
+            <a href="/#contact"> تواصل </a>
+          </nav>
+          <div class="footer-social">
+            <a
+              href="https://www.instagram.com/setro_store?igsi=Mnc3NTlydDJja3Bw"
+              target="_blank"
+              class="social-link instagram"
+              aria-label="إنستغرام"
+            >
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a
+              href="https://www.tiktok.com/@setro_store/photo/7628653404377713928?_r=1&_t=ZS-99GR3gyAFM8"
+              target="_blank"
+              class="social-link tiktok"
+              aria-label="تيك توك"
+            >
+              <i class="fab fa-tiktok"></i>
+            </a>
+            <a
+              href="https://www.facebook.com/people/Setro-store/100064063505914/"
+              target="_blank"
+              class="social-link facebook"
+              aria-label="فيسبوك"
+            >
+              <i class="fab fa-facebook"></i>
+            </a>
+            <a
+              href="https://wa.me/201023458735"
+              class="social-link whatsapp"
+              aria-label="واتساب"
+            >
+              <i class="fab fa-whatsapp"></i>
+            </a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            © <span id="currentYear"></span> setro store — جميع الحقوق محفوظة
+          </p>
+        </div>
+      </div>
+    </footer>
+    <div class="floating-actions">
+      <button
+        class="back-to-top"
+        id="backToTop"
+        aria-label="العودة للأعلى"
+        type="button"
+      >
+        <i class="fas fa-arrow-up"></i>
+      </button>
+    </div>
+         <a href="https://wa.me/201023458735"
+   class="floating-whatsapp"
+   target="_blank"
+   rel="noopener"
+   aria-label="تواصل معنا عبر واتساب">
+
+    <i class="fa-brands fa-whatsapp"></i>
+
+    <span>تواصل معنا</span>
+
+</a>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/index.js"></script>
+    <script src="js/cart.js"></script>
+  </body>
+</html>
