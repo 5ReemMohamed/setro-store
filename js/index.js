@@ -4,11 +4,11 @@ document.addEventListener("DOMContentLoaded", function () {
   if (heroImage) {
 
     const heroImages = [
-      "../images/ramadan.jpg",
-      "../images/eid.jpg",
-      "../images/party.jpg",
-      "../images/envelopes.jpg",
-      "../images/toys.jpg",
+      "images/ramadan.jpg",
+      "images/eid.jpg",
+      "images/party.jpg",
+      "images/envelopes.jpg",
+      "images/toys.jpg",
     ];
 
     let currentImage = 0;
